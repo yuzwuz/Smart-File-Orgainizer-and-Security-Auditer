@@ -1,0 +1,70 @@
+============================================================
+ PERMISSION REPORT
+============================================================
+Report generated    : 2026-12-05 23:55:09
+Scanned directory   : /home/student/Smart-File-Organizer/test_files
+Scan time           : 2026-12-05 23:55:05
+Total files scanned : 19
+Total subdirectories: 8
+
+--- Current policy ---
+File: /home/student/Smart-File-Organizer/config/permissions.conf
+  DOCUMENT_PERMISSION  = 644
+  IMAGE_PERMISSION     = 644
+  VIDEO_PERMISSION     = 644
+  AUDIO_PERMISSION     = 644
+  ARCHIVE_PERMISSION   = 644
+  SOURCE_PERMISSION    = 644
+  SCRIPT_PERMISSION    = 755
+  PRIVATE_PERMISSION   = 600
+  PRIVATE_PATTERNS     = id_rsa,id_ed25519,*.key,*.pem,.env,*secret*,*password*,*private*
+  SMALL_LIMIT_BYTES    = 1048576
+  LARGE_LIMIT_BYTES    = 104857600
+  RECENT_DAYS          = 7
+  OLD_DAYS             = 30
+  TOP_N                = 5
+
+--- Permission audit summary ---
+  COMPLIANT        17
+  WORLD-WRITABLE   0
+  PERMISSIVE       0
+  RESTRICTIVE      0
+  UNCERTAIN        2
+  TOTAL            19
+
+--- Current and recommended permissions ---
+#     MODE  SYMBOLIC   WANT  STATUS          FILE
+1     644   rw-r--r--  644   COMPLIANT       videos/lecture.mp4
+2     644   rw-r--r--  644   COMPLIANT       videos/large_movie.avi
+3     644   rw-r--r--  644   COMPLIANT       videos/medium_clip.mkv
+4     644   rw-r--r--  644   COMPLIANT       images/logo.png
+5     644   rw-r--r--  644   COMPLIANT       images/photo.jpg
+6     644   rw-r--r--  644   COMPLIANT       audio/beep.wav
+7     644   rw-r--r--  644   COMPLIANT       archives/documents.tar.gz
+8     644   rw-r--r--  644   COMPLIANT       scripts/hello.c
+9     644   rw-r--r--  644   COMPLIANT       scripts/library.sh
+10    755   rwxr-xr-x  755   COMPLIANT       scripts/runme
+11    755   rwxr-xr-x  755   COMPLIANT       scripts/backup.sh
+12    664   rw-rw-r--  -     UNCERTAIN       other/shared.dat
+13    644   rw-r--r--  644   COMPLIANT       other/README
+14    644   rw-r--r--  -     UNCERTAIN       other/data.xyz
+15    644   rw-r--r--  644   COMPLIANT       documents/readme.txt
+16    644   rw-r--r--  644   COMPLIANT       documents/my semester report.txt
+17    644   rw-r--r--  644   COMPLIANT       documents/budget (final) & draft.txt
+18    644   rw-r--r--  644   COMPLIANT       documents/notes.pdf
+19    600   rw-------  600   COMPLIANT       documents/my_secret_notes.txt
+
+--- Permission mismatches ---
+#     MODE  SYMBOLIC   WANT  STATUS          FILE
+12    664   rw-rw-r--  -     UNCERTAIN       other/shared.dat
+14    644   rw-r--r--  -     UNCERTAIN       other/data.xyz
+
+--- Successful permission changes (this session): 6 ---
+  600 -> 644 /home/student/Smart-File-Organizer/test_files/audio/beep.wav (verified)
+  777 -> 755 /home/student/Smart-File-Organizer/test_files/scripts/runme (verified)
+  666 -> 664 /home/student/Smart-File-Organizer/test_files/other/shared.dat (verified)
+  666 -> 644 /home/student/Smart-File-Organizer/test_files/documents/my semester report.txt (verified)
+  777 -> 644 /home/student/Smart-File-Organizer/test_files/documents/notes.pdf (verified)
+  644 -> 600 /home/student/Smart-File-Organizer/test_files/documents/my_secret_notes.txt (verified)
+
+--- Failed or skipped changes (this session): 0 ---

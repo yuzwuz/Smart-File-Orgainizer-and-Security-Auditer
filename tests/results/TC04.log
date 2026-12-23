@@ -1,0 +1,113 @@
+$ printf 1\\n/tmp/tmp.Dv9yOnm63h/TC04/data\\nn\\n5\\n1\\n0\\n6\\nn\\n11\\n | ./main.sh
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: none yet
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Enter the directory to scan (blank to go back): Scanning...
+
+--- Scan summary ---
+Scanned directory : /tmp/tmp.Dv9yOnm63h/TC04/data
+Scan time         : 2026-12-05 23:56:54
+Regular files     : 3
+Subdirectories    : 0
+Symbolic links    : 0 (listed only, never followed or changed)
+Other objects     : 0
+Access errors     : 0
+Show details of every file? [y/N]: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/TC04/data  (3 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: 
+--- Permission audit summary ---
+  COMPLIANT        2
+  WORLD-WRITABLE   1
+  PERMISSIVE       0
+  RESTRICTIVE      0
+  UNCERTAIN        0
+  TOTAL            3
+
+  1) Show all files
+  2) Show only files that differ from the policy
+  3) Explain one file
+  4) Explain read, write and execute
+  0) Back to main menu
+Choice: #     MODE  SYMBOLIC   WANT  STATUS          FILE
+1     777   rwxrwxrwx  644   WORLD-WRITABLE  open.txt
+2     644   rw-r--r--  644   COMPLIANT       plain.txt
+3     755   rwxr-xr-x  755   COMPLIANT       tool.sh
+
+  1) Show all files
+  2) Show only files that differ from the policy
+  3) Explain one file
+  4) Explain read, write and execute
+  0) Back to main menu
+Choice: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/TC04/data  (3 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: 
+--- World-writable files: 1 ---
+  File        : /tmp/tmp.Dv9yOnm63h/TC04/data/open.txt
+  Current     : 777 (rwxrwxrwx)
+  Recommended : 644
+  Reason      : any user who can reach this file can alter or empty its contents [document policy]
+  Action      : chmod 644 -- /tmp/tmp.Dv9yOnm63h/TC04/data/open.txt
+
+Show the full security audit? [y/N]: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/TC04/data  (3 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Goodbye.
+[exit status 0]

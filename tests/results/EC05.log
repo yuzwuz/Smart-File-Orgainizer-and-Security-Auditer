@@ -1,0 +1,135 @@
+$ printf 1\\n/tmp/tmp.Dv9yOnm63h/EC05/data\\nn\\n5\\n1\\n0\\n10\\n1\\n0\\n11\\n | ./main.sh
+WARNING: Configuration file not found or unreadable; safe default policy is in use
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: none yet
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Enter the directory to scan (blank to go back): Scanning...
+
+--- Scan summary ---
+Scanned directory : /tmp/tmp.Dv9yOnm63h/EC05/data
+Scan time         : 2026-12-05 23:56:55
+Regular files     : 1
+Subdirectories    : 0
+Symbolic links    : 0 (listed only, never followed or changed)
+Other objects     : 0
+Access errors     : 0
+Show details of every file? [y/N]: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/EC05/data  (1 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: 
+--- Permission audit summary ---
+  COMPLIANT        0
+  WORLD-WRITABLE   1
+  PERMISSIVE       0
+  RESTRICTIVE      0
+  UNCERTAIN        0
+  TOTAL            1
+
+  1) Show all files
+  2) Show only files that differ from the policy
+  3) Explain one file
+  4) Explain read, write and execute
+  0) Back to main menu
+Choice: #     MODE  SYMBOLIC   WANT  STATUS          FILE
+1     666   rw-rw-rw-  644   WORLD-WRITABLE  a.txt
+
+  1) Show all files
+  2) Show only files that differ from the policy
+  3) Explain one file
+  4) Explain read, write and execute
+  0) Back to main menu
+Choice: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/EC05/data  (1 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: 
+--- Configuration Settings ---
+  1) Show current policy
+  2) Change a setting
+  3) Reload from file
+  4) Restore safe defaults
+  0) Back to main menu
+Choice: 
+--- Current policy ---
+File: /tmp/tmp.Dv9yOnm63h/EC05/permissions.conf
+  DOCUMENT_PERMISSION  = 644
+  IMAGE_PERMISSION     = 644
+  VIDEO_PERMISSION     = 644
+  AUDIO_PERMISSION     = 644
+  ARCHIVE_PERMISSION   = 644
+  SOURCE_PERMISSION    = 644
+  SCRIPT_PERMISSION    = 755
+  PRIVATE_PERMISSION   = 600
+  PRIVATE_PATTERNS     = id_rsa,id_ed25519,*.key,*.pem,.env,*secret*,*password*,*private*
+  SMALL_LIMIT_BYTES    = 1048576
+  LARGE_LIMIT_BYTES    = 104857600
+  RECENT_DAYS          = 7
+  OLD_DAYS             = 30
+  TOP_N                = 5
+
+--- Configuration Settings ---
+  1) Show current policy
+  2) Change a setting
+  3) Reload from file
+  4) Restore safe defaults
+  0) Back to main menu
+Choice: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/EC05/data  (1 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Goodbye.
+[exit status 0]

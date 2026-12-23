@@ -1,0 +1,22 @@
+flowchart TB
+    U([User]) --> M[Main Menu<br/>main.sh]
+    M --> SC[Directory Scanner<br/>scanner.sh]
+    M --> CM[Configuration<br/>config.sh]
+    FS[(File System)] --> SC
+    CF[/permissions.conf/] --> CM
+    SC --> CA[File Categorizer<br/>categorizer.sh]
+    SC --> SZ[Size Analyzer<br/>size_analyzer.sh]
+    SC --> AG[Age Analyzer<br/>age_analyzer.sh]
+    CA --> PA[Permission Auditor<br/>permissions.sh]
+    CM --> PA
+    PA --> SA[Security Auditor<br/>security_audit.sh]
+    PA --> PM[Permission Manager<br/>permission_manager.sh]
+    PM -- approved chmod --> FS
+    PM --> LG[(audit.log)]
+    CA --> RG[Report Generator<br/>report_generator.sh]
+    SZ --> RG
+    AG --> RG
+    SA --> RG
+    PM --> RG
+    LG --> RG
+    RG --> OR[/Output Reports/]

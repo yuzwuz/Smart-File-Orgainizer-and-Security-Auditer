@@ -1,0 +1,82 @@
+$ printf 1\\n/tmp/tmp.Dv9yOnm63h/EC03/data\\nn\\n6\\ny\\n11\\n | ./main.sh
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: none yet
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Enter the directory to scan (blank to go back): Scanning...
+
+--- Scan summary ---
+Scanned directory : /tmp/tmp.Dv9yOnm63h/EC03/data
+Scan time         : 2026-12-05 23:56:55
+Regular files     : 1
+Subdirectories    : 1
+Symbolic links    : 0 (listed only, never followed or changed)
+Other objects     : 0
+Access errors     : 1
+  ! find: '/tmp/tmp.Dv9yOnm63h/EC03/data/locked': Permission denied
+Show details of every file? [y/N]: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/EC03/data  (1 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: 
+--- World-writable files: 0 ---
+No world-writable regular files were found.
+Show the full security audit? [y/N]: 
+--- WORLD-WRITABLE FILES (highest priority): 0 ---
+
+--- Overly permissive compared with policy: 0 ---
+
+--- Recommendation uncertain: 0 ---
+
+--- Policy differences that are not security risks: 0 ---
+
+--- Special bits (setuid, setgid, sticky) and disguised programs ---
+  none
+
+--- Items that could not be fully audited ---
+  find: '/tmp/tmp.Dv9yOnm63h/EC03/data/locked': Permission denied
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/EC03/data  (1 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Goodbye.
+[exit status 0]

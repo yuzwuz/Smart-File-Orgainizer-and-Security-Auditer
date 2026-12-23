@@ -1,0 +1,7 @@
+# Generated test data (rebuild with: bash tests/create_test_files.sh)
+# Contains sparse files including large_movie.avi (>100 MB, over GitHub's limit)
+test_files/
+
+# Runtime logs
+logs/*.log
+!logs/.gitkeep

@@ -1,0 +1,30 @@
+============================================================
+ AUDIT LOG
+============================================================
+Report generated    : 2026-12-05 23:55:09
+Scanned directory   : /home/student/Smart-File-Organizer/test_files
+Scan time           : 2026-12-05 23:55:05
+Total files scanned : 19
+Total subdirectories: 8
+
+--- Successful permission changes (this session): 6 ---
+  600 -> 644 /home/student/Smart-File-Organizer/test_files/audio/beep.wav (verified)
+  777 -> 755 /home/student/Smart-File-Organizer/test_files/scripts/runme (verified)
+  666 -> 664 /home/student/Smart-File-Organizer/test_files/other/shared.dat (verified)
+  666 -> 644 /home/student/Smart-File-Organizer/test_files/documents/my semester report.txt (verified)
+  777 -> 644 /home/student/Smart-File-Organizer/test_files/documents/notes.pdf (verified)
+  644 -> 600 /home/student/Smart-File-Organizer/test_files/documents/my_secret_notes.txt (verified)
+
+--- Failed or skipped changes (this session): 0 ---
+
+--- Complete operation log ---
+2026-12-05 23:54:39 | user=student | SCAN /home/student/Smart-File-Organizer/test_files files=19 dirs=8 symlinks=1 errors=0
+2026-12-05 23:54:58 | user=student | SCAN /home/student/Smart-File-Organizer/test_files files=19 dirs=8 symlinks=1 errors=0
+2026-12-05 23:55:05 | user=student | CHMOD OK 600 -> 644 /home/student/Smart-File-Organizer/test_files/audio/beep.wav (verified)
+2026-12-05 23:55:05 | user=student | CHMOD OK 777 -> 755 /home/student/Smart-File-Organizer/test_files/scripts/runme (verified)
+2026-12-05 23:55:05 | user=student | CHMOD OK 666 -> 664 /home/student/Smart-File-Organizer/test_files/other/shared.dat (verified)
+2026-12-05 23:55:05 | user=student | CHMOD OK 666 -> 644 /home/student/Smart-File-Organizer/test_files/documents/my semester report.txt (verified)
+2026-12-05 23:55:05 | user=student | CHMOD OK 777 -> 644 /home/student/Smart-File-Organizer/test_files/documents/notes.pdf (verified)
+2026-12-05 23:55:05 | user=student | CHMOD OK 644 -> 600 /home/student/Smart-File-Organizer/test_files/documents/my_secret_notes.txt (verified)
+2026-12-05 23:55:05 | user=student | SCAN /home/student/Smart-File-Organizer/test_files files=19 dirs=8 symlinks=1 errors=0
+2026-12-05 23:55:09 | user=student | REPORT generating in /home/student/Smart-File-Organizer/reports/run_20261205_235509 for /home/student/Smart-File-Organizer/test_files

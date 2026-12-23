@@ -1,0 +1,136 @@
+$ printf 1\\n/tmp/tmp.Dv9yOnm63h/EC02/data\\nn\\n7\\n1\\n2\\nyes\\n8\\n11\\n | ./main.sh
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: none yet
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Enter the directory to scan (blank to go back): Scanning...
+
+--- Scan summary ---
+Scanned directory : /tmp/tmp.Dv9yOnm63h/EC02/data
+Scan time         : 2026-12-05 23:56:55
+Regular files     : 10
+Subdirectories    : 1
+Symbolic links    : 0 (listed only, never followed or changed)
+Other objects     : 0
+Access errors     : 0
+Show details of every file? [y/N]: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/EC02/data  (10 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Rescanning so that the preview uses current permissions...
+
+--- Apply Permission Profiles ---
+  1) Tighten only: remove permissions beyond the policy (safest)
+  2) Full policy: set the recommended mode (may add permissions)
+  3) World-writable files only: remove others-write
+  4) Choose individual files (full policy)
+  0) Back to main menu
+Choice: 
+--- Proposed changes: 10 ---
+    1) 666 -> 644  it's.txt
+       reason: document policy
+    2) 666 -> 644  two?lines.txt
+       reason: document policy
+    3) 666 -> 644  =1+1.txt
+       reason: document policy
+    4) 666 -> 644  -dash.txt
+       reason: document policy
+    5) 666 -> 644    leading and trailing  .txt
+       reason: document policy
+    6) 666 -> 644  folder with space/inner file.txt
+       reason: document policy
+    7) 666 -> 644  $(touch PWNED).txt
+       reason: document policy
+    8) 666 -> 644  semi;colon & star*.txt
+       reason: document policy
+    9) 666 -> 644  my file.txt
+       reason: document policy
+   10) 666 -> 644  quote"and,comma.txt
+       reason: document policy
+
+  1) Dry run (show the commands only)
+  2) Apply these changes
+  0) Cancel
+Choice: Apply 10 change(s)? Type yes to confirm: 
+--- Applying changes ---
+  [OK]     666 -> 644 /tmp/tmp.Dv9yOnm63h/EC02/data/it's.txt (verified)
+  [OK]     666 -> 644 /tmp/tmp.Dv9yOnm63h/EC02/data/two?lines.txt (verified)
+  [OK]     666 -> 644 /tmp/tmp.Dv9yOnm63h/EC02/data/=1+1.txt (verified)
+  [OK]     666 -> 644 /tmp/tmp.Dv9yOnm63h/EC02/data/-dash.txt (verified)
+  [OK]     666 -> 644 /tmp/tmp.Dv9yOnm63h/EC02/data/  leading and trailing  .txt (verified)
+  [OK]     666 -> 644 /tmp/tmp.Dv9yOnm63h/EC02/data/folder with space/inner file.txt (verified)
+  [OK]     666 -> 644 /tmp/tmp.Dv9yOnm63h/EC02/data/$(touch PWNED).txt (verified)
+  [OK]     666 -> 644 /tmp/tmp.Dv9yOnm63h/EC02/data/semi;colon & star*.txt (verified)
+  [OK]     666 -> 644 /tmp/tmp.Dv9yOnm63h/EC02/data/my file.txt (verified)
+  [OK]     666 -> 644 /tmp/tmp.Dv9yOnm63h/EC02/data/quote"and,comma.txt (verified)
+Succeeded: 10   Failed: 0
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/EC02/data  (10 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]:   created scan_report.txt
+  created category_report.csv
+  created size_analysis.txt
+  created age_analysis.txt
+  created permission_report.txt
+  created security_audit.txt
+  created audit_log.txt
+Reports saved in: /tmp/tmp.Dv9yOnm63h/EC02/reports/run_20261205_235655
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/EC02/data  (10 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Goodbye.
+[exit status 0]

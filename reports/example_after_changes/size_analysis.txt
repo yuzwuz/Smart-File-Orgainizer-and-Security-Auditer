@@ -1,0 +1,30 @@
+============================================================
+ SIZE ANALYSIS
+============================================================
+Report generated    : 2026-12-05 23:55:09
+Scanned directory   : /home/student/Smart-File-Organizer/test_files
+Scan time           : 2026-12-05 23:55:05
+Total files scanned : 19
+Total subdirectories: 8
+
+--- File size analysis ---
+Total files           : 19
+Total size of files   : 111149973 bytes (106.0 MB)
+Disk space used (du)  : 104K
+Small  (< 1.0 MB)     : 17
+Medium (1.0 MB to 100.0 MB) : 1
+Large  (> 100.0 MB)   : 1
+
+--- Largest files ---
+      101.0 MB  (105906176 bytes)  videos/large_movie.avi
+        5.0 MB  (5242880 bytes)  videos/medium_clip.mkv
+         410 B  (410 bytes)  archives/documents.tar.gz
+          50 B  (50 bytes)  scripts/library.sh
+          48 B  (48 bytes)  scripts/hello.c
+
+--- Smallest files ---
+          10 B  (10 bytes)  other/data.xyz
+          14 B  (14 bytes)  documents/budget (final) & draft.txt
+          22 B  (22 bytes)  images/photo.jpg
+          23 B  (23 bytes)  documents/my_secret_notes.txt
+          24 B  (24 bytes)  videos/lecture.mp4

@@ -1,0 +1,109 @@
+$ printf 1\\n/home/tester/foreign\\nn\\n7\\n3\\n2\\nyes\\n8\\n11\\n | ./main.sh
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: none yet
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Enter the directory to scan (blank to go back): Scanning...
+
+--- Scan summary ---
+Scanned directory : /home/tester/foreign
+Scan time         : 2026-12-05 23:56:55
+Regular files     : 1
+Subdirectories    : 0
+Symbolic links    : 0 (listed only, never followed or changed)
+Other objects     : 0
+Access errors     : 0
+Show details of every file? [y/N]: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /home/tester/foreign  (1 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Rescanning so that the preview uses current permissions...
+
+--- Apply Permission Profiles ---
+  1) Tighten only: remove permissions beyond the policy (safest)
+  2) Full policy: set the recommended mode (may add permissions)
+  3) World-writable files only: remove others-write
+  4) Choose individual files (full policy)
+  0) Back to main menu
+Choice: 
+--- Proposed changes: 1 ---
+    1) 666 -> 664  root_file.txt
+       reason: document policy
+
+  1) Dry run (show the commands only)
+  2) Apply these changes
+  0) Cancel
+Choice: Apply 1 change(s)? Type yes to confirm: 
+--- Applying changes ---
+  [FAILED] 666 -> 664 /home/tester/foreign/root_file.txt (chmod error: chmod: changing permissions of '/home/tester/foreign/root_file.txt': Operation not permitted)
+Succeeded: 0   Failed: 1
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /home/tester/foreign  (1 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]:   created scan_report.txt
+  created category_report.csv
+  created size_analysis.txt
+  created age_analysis.txt
+  created permission_report.txt
+  created security_audit.txt
+  created audit_log.txt
+Reports saved in: /tmp/tmp.Dv9yOnm63h/EC08/reports/run_20261205_235655
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /home/tester/foreign  (1 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Goodbye.
+[exit status 0]

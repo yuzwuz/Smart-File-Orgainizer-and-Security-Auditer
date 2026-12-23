@@ -1,0 +1,149 @@
+$ printf 1\\n/tmp/tmp.Dv9yOnm63h/EC11/data\\nn\\n7\\n1\\n11\\n | ./main.sh
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: none yet
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Enter the directory to scan (blank to go back): Scanning...
+
+--- Scan summary ---
+Scanned directory : /tmp/tmp.Dv9yOnm63h/EC11/data
+Scan time         : 2026-12-05 23:56:56
+Regular files     : 2
+Subdirectories    : 0
+Symbolic links    : 0 (listed only, never followed or changed)
+Other objects     : 0
+Access errors     : 0
+Show details of every file? [y/N]: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/EC11/data  (2 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Rescanning so that the preview uses current permissions...
+
+--- Apply Permission Profiles ---
+  1) Tighten only: remove permissions beyond the policy (safest)
+  2) Full policy: set the recommended mode (may add permissions)
+  3) World-writable files only: remove others-write
+  4) Choose individual files (full policy)
+  0) Back to main menu
+Choice: 
+--- Proposed changes: 0 ---
+
+--- Left unchanged for safety: 2 ---
+  hard.txt: has 2 hard links, one may be outside this folder
+  suid.txt: has special bits (4777)
+No changes are needed or allowed.
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/EC11/data  (2 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Goodbye.
+[exit status 0]
+$ printf 1\\n/etc\\nn\\n7\\n11\\n | ./main.sh
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: none yet
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Enter the directory to scan (blank to go back): Scanning...
+
+--- Scan summary ---
+Scanned directory : /etc
+Scan time         : 2026-12-05 23:56:56
+Regular files     : 466
+Subdirectories    : 183
+Symbolic links    : 757 (listed only, never followed or changed)
+Other objects     : 0
+Access errors     : 5
+  ! find: '/etc/redis': Permission denied
+  ! find: '/etc/credstore.encrypted': Permission denied
+  ! find: '/etc/polkit-1/rules.d': Permission denied
+  ! find: '/etc/credstore': Permission denied
+  ! find: '/etc/ssl/private': Permission denied
+Show details of every file? [y/N]: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /etc  (466 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: ERROR: For safety, permissions cannot be changed in /etc. Select a project or test folder.
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /etc  (466 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Goodbye.
+[exit status 0]

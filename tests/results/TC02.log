@@ -1,0 +1,124 @@
+$ printf 1\\n/tmp/tmp.Dv9yOnm63h/TC02/data/sample\\nn\\n2\\n5\\n0\\n8\\n11\\n | ./main.sh
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: none yet
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Enter the directory to scan (blank to go back): Scanning...
+
+--- Scan summary ---
+Scanned directory : /tmp/tmp.Dv9yOnm63h/TC02/data/sample
+Scan time         : 2026-12-05 23:56:54
+Regular files     : 19
+Subdirectories    : 8
+Symbolic links    : 1 (listed only, never followed or changed)
+Other objects     : 0
+Access errors     : 0
+Show details of every file? [y/N]: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/TC02/data/sample  (19 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: 
+--- File categories ---
+Category     Files
+Documents    6
+Images       2
+Videos       3
+Audio        1
+Scripts      4
+Archives     1
+Other        2
+TOTAL        19
+
+  1) List Documents
+  2) List Images
+  3) List Videos
+  4) List Audio
+  5) List Scripts
+  6) List Archives
+  7) List Other
+  0) Back to main menu
+Choice: 
+--- Scripts ---
+  text/x-c                     scripts/hello.c
+  text/plain                   scripts/library.sh
+  text/x-shellscript           scripts/runme
+  text/x-shellscript           scripts/backup.sh
+
+  1) List Documents
+  2) List Images
+  3) List Videos
+  4) List Audio
+  5) List Scripts
+  6) List Archives
+  7) List Other
+  0) Back to main menu
+Choice: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/TC02/data/sample  (19 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]:   created scan_report.txt
+  created category_report.csv
+  created size_analysis.txt
+  created age_analysis.txt
+  created permission_report.txt
+  created security_audit.txt
+  created audit_log.txt
+Reports saved in: /tmp/tmp.Dv9yOnm63h/TC02/reports/run_20261205_235654
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/TC02/data/sample  (19 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Goodbye.
+[exit status 0]

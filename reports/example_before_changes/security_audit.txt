@@ -1,0 +1,76 @@
+============================================================
+ SECURITY AUDIT REPORT
+============================================================
+Report generated    : 2026-12-05 23:56:41
+Scanned directory   : /home/student/Smart-File-Organizer/test_files
+Scan time           : 2026-12-05 23:56:41
+Total files scanned : 19
+Total subdirectories: 8
+
+--- Permission audit summary ---
+  COMPLIANT        12
+  WORLD-WRITABLE   4
+  PERMISSIVE       1
+  RESTRICTIVE      1
+  UNCERTAIN        1
+  TOTAL            19
+
+--- WORLD-WRITABLE FILES (highest priority): 4 ---
+  File        : /home/student/Smart-File-Organizer/test_files/scripts/runme
+  Current     : 777 (rwxrwxrwx)
+  Recommended : 755
+  Reason      : any user who can reach this script can change the code that later gets run [script with a #! line: meant to be executed]
+  Action      : chmod 755 -- /home/student/Smart-File-Organizer/test_files/scripts/runme
+
+  File        : /home/student/Smart-File-Organizer/test_files/other/shared.dat
+  Current     : 666 (rw-rw-rw-)
+  Recommended : 664
+  Reason      : any user who can reach this file can alter or empty its contents [unknown file type: no automatic profile]
+  Action      : chmod 664 -- /home/student/Smart-File-Organizer/test_files/other/shared.dat
+
+  File        : /home/student/Smart-File-Organizer/test_files/documents/my semester report.txt
+  Current     : 666 (rw-rw-rw-)
+  Recommended : 644
+  Reason      : any user who can reach this file can alter or empty its contents [document policy]
+  Action      : chmod 644 -- /home/student/Smart-File-Organizer/test_files/documents/my\ semester\ report.txt
+
+  File        : /home/student/Smart-File-Organizer/test_files/documents/notes.pdf
+  Current     : 777 (rwxrwxrwx)
+  Recommended : 644
+  Reason      : any user who can reach this file can alter or empty its contents [document policy]
+  Action      : chmod 644 -- /home/student/Smart-File-Organizer/test_files/documents/notes.pdf
+
+
+--- Overly permissive compared with policy: 1 ---
+  File        : /home/student/Smart-File-Organizer/test_files/documents/my_secret_notes.txt
+  Current     : 644 (rw-r--r--)
+  Recommended : 600
+  Reason      : grants more access than the policy needs [private file: only the owner should have access]
+  Action      : chmod 600 -- /home/student/Smart-File-Organizer/test_files/documents/my_secret_notes.txt
+
+
+--- Recommendation uncertain: 1 ---
+  File        : /home/student/Smart-File-Organizer/test_files/other/data.xyz
+  Current     : 644 (rw-r--r--)
+  Recommended : unknown
+  Reason      : not proven unsafe; a person should decide [unknown file type: no automatic profile]
+  Action      : inspect the file and decide who needs access
+
+
+--- Policy differences that are not security risks: 1 ---
+  File        : /home/student/Smart-File-Organizer/test_files/audio/beep.wav
+  Current     : 600 (rw-------)
+  Recommended : 644
+  Reason      : not a security risk; it is only stricter than the policy [audio policy]
+  Action      : no action needed unless more access is wanted
+
+
+--- Special bits (setuid, setgid, sticky) and disguised programs ---
+  none
+
+--- Items that could not be fully audited ---
+  none
+
+--- Note ---
+A difference from policy is not automatically a vulnerability. Real access
+also depends on the permissions of parent directories, ACLs and mount options.

@@ -1,0 +1,158 @@
+$ printf 1\\n/tmp/tmp.Dv9yOnm63h/EC07/data\\nn\\n5\\n1\\n0\\n7\\n2\\n2\\nyes\\n11\\n | ./main.sh
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: none yet
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Enter the directory to scan (blank to go back): Scanning...
+
+--- Scan summary ---
+Scanned directory : /tmp/tmp.Dv9yOnm63h/EC07/data
+Scan time         : 2026-12-05 23:56:55
+Regular files     : 4
+Subdirectories    : 0
+Symbolic links    : 0 (listed only, never followed or changed)
+Other objects     : 0
+Access errors     : 0
+Show details of every file? [y/N]: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/EC07/data  (4 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: 
+--- Permission audit summary ---
+  COMPLIANT        1
+  WORLD-WRITABLE   0
+  PERMISSIVE       0
+  RESTRICTIVE      0
+  UNCERTAIN        3
+  TOTAL            4
+
+  1) Show all files
+  2) Show only files that differ from the policy
+  3) Explain one file
+  4) Explain read, write and execute
+  0) Back to main menu
+Choice: #     MODE  SYMBOLIC   WANT  STATUS          FILE
+1     755   rwxr-xr-x  -     UNCERTAIN       fake.jpg
+2     640   rw-r-----  -     UNCERTAIN       blob.qqq
+3     755   rwxr-xr-x  -     UNCERTAIN       odd.sh
+4     644   rw-r--r--  644   COMPLIANT       noext
+
+  1) Show all files
+  2) Show only files that differ from the policy
+  3) Explain one file
+  4) Explain read, write and execute
+  0) Back to main menu
+Choice: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/EC07/data  (4 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Rescanning so that the preview uses current permissions...
+
+--- Apply Permission Profiles ---
+  1) Tighten only: remove permissions beyond the policy (safest)
+  2) Full policy: set the recommended mode (may add permissions)
+  3) World-writable files only: remove others-write
+  4) Choose individual files (full policy)
+  0) Back to main menu
+Choice: 
+--- Proposed changes: 0 ---
+No changes are needed or allowed.
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/EC07/data  (4 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: 
+--- File categories ---
+Category     Files
+Documents    1
+Images       1
+Videos       0
+Audio        0
+Scripts      1
+Archives     0
+Other        1
+TOTAL        4
+
+  1) List Documents
+  2) List Images
+  3) List Videos
+  4) List Audio
+  5) List Scripts
+  6) List Archives
+  7) List Other
+  0) Back to main menu
+Choice: ERROR: Invalid choice.
+
+  1) List Documents
+  2) List Images
+  3) List Videos
+  4) List Audio
+  5) List Scripts
+  6) List Archives
+  7) List Other
+  0) Back to main menu
+Choice: ERROR: Invalid choice.
+
+  1) List Documents
+  2) List Images
+  3) List Videos
+  4) List Audio
+  5) List Scripts
+  6) List Archives
+  7) List Other
+  0) Back to main menu
+Choice: 
+Input closed. Exiting.
+[exit status 0]

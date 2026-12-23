@@ -1,0 +1,122 @@
+$ printf 10\\n1\\n2\\n1\\n777\\n2\\n1\\n640\\n0\\n11\\n | ./main.sh
+WARNING: Line 1 (DOCUMENT_PERMISSION): a policy may not make files world-writable; default used
+WARNING: Line 2 (IMAGE_PERMISSION): must be a three digit octal mode such as 644; default used
+WARNING: Line 3 (PRIVATE_PERMISSION): private files may not give group or others any access; default used
+WARNING: Line 4 (RECENT_DAYS): must be a positive whole number; default used
+WARNING: Line 5 (SCRIPT_PERMISSION): must be a three digit octal mode such as 644; default used
+WARNING: Line 6 ignored: not in KEY=VALUE form
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: none yet
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: 
+--- Configuration Settings ---
+  1) Show current policy
+  2) Change a setting
+  3) Reload from file
+  4) Restore safe defaults
+  0) Back to main menu
+Choice: 
+--- Current policy ---
+File: /tmp/tmp.Dv9yOnm63h/EC06/permissions.conf
+  DOCUMENT_PERMISSION  = 644
+  IMAGE_PERMISSION     = 644
+  VIDEO_PERMISSION     = 644
+  AUDIO_PERMISSION     = 644
+  ARCHIVE_PERMISSION   = 644
+  SOURCE_PERMISSION    = 644
+  SCRIPT_PERMISSION    = 755
+  PRIVATE_PERMISSION   = 600
+  PRIVATE_PATTERNS     = id_rsa,id_ed25519,*.key,*.pem,.env,*secret*,*password*,*private*
+  SMALL_LIMIT_BYTES    = 1048576
+  LARGE_LIMIT_BYTES    = 104857600
+  RECENT_DAYS          = 7
+  OLD_DAYS             = 30
+  TOP_N                = 5
+
+--- Configuration Settings ---
+  1) Show current policy
+  2) Change a setting
+  3) Reload from file
+  4) Restore safe defaults
+  0) Back to main menu
+Choice: 
+--- Choose a setting to change ---
+   1) DOCUMENT_PERMISSION  = 644
+   2) IMAGE_PERMISSION     = 644
+   3) VIDEO_PERMISSION     = 644
+   4) AUDIO_PERMISSION     = 644
+   5) ARCHIVE_PERMISSION   = 644
+   6) SOURCE_PERMISSION    = 644
+   7) SCRIPT_PERMISSION    = 755
+   8) PRIVATE_PERMISSION   = 600
+   9) PRIVATE_PATTERNS     = id_rsa,id_ed25519,*.key,*.pem,.env,*secret*,*password*,*private*
+  10) SMALL_LIMIT_BYTES    = 1048576
+  11) LARGE_LIMIT_BYTES    = 104857600
+  12) RECENT_DAYS          = 7
+  13) OLD_DAYS             = 30
+  14) TOP_N                = 5
+Setting number (0 to go back): New value for DOCUMENT_PERMISSION: ERROR: Rejected: a policy may not make files world-writable.
+
+--- Configuration Settings ---
+  1) Show current policy
+  2) Change a setting
+  3) Reload from file
+  4) Restore safe defaults
+  0) Back to main menu
+Choice: 
+--- Choose a setting to change ---
+   1) DOCUMENT_PERMISSION  = 644
+   2) IMAGE_PERMISSION     = 644
+   3) VIDEO_PERMISSION     = 644
+   4) AUDIO_PERMISSION     = 644
+   5) ARCHIVE_PERMISSION   = 644
+   6) SOURCE_PERMISSION    = 644
+   7) SCRIPT_PERMISSION    = 755
+   8) PRIVATE_PERMISSION   = 600
+   9) PRIVATE_PATTERNS     = id_rsa,id_ed25519,*.key,*.pem,.env,*secret*,*password*,*private*
+  10) SMALL_LIMIT_BYTES    = 1048576
+  11) LARGE_LIMIT_BYTES    = 104857600
+  12) RECENT_DAYS          = 7
+  13) OLD_DAYS             = 30
+  14) TOP_N                = 5
+Setting number (0 to go back): New value for DOCUMENT_PERMISSION: Saved: DOCUMENT_PERMISSION=640
+
+--- Configuration Settings ---
+  1) Show current policy
+  2) Change a setting
+  3) Reload from file
+  4) Restore safe defaults
+  0) Back to main menu
+Choice: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: none yet
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Goodbye.
+[exit status 0]

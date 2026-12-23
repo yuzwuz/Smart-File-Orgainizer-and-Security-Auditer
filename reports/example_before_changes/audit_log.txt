@@ -1,0 +1,16 @@
+============================================================
+ AUDIT LOG
+============================================================
+Report generated    : 2026-12-05 23:56:41
+Scanned directory   : /home/student/Smart-File-Organizer/test_files
+Scan time           : 2026-12-05 23:56:41
+Total files scanned : 19
+Total subdirectories: 8
+
+--- Successful permission changes (this session): 0 ---
+
+--- Failed or skipped changes (this session): 0 ---
+
+--- Complete operation log ---
+2026-12-05 23:56:41 | user=student | SCAN /home/student/Smart-File-Organizer/test_files files=19 dirs=8 symlinks=1 errors=0
+2026-12-05 23:56:41 | user=student | REPORT generating in /home/student/Smart-File-Organizer/reports/run_20261205_235641 for /home/student/Smart-File-Organizer/test_files

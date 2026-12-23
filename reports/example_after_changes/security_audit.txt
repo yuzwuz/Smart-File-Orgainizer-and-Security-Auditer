@@ -1,0 +1,46 @@
+============================================================
+ SECURITY AUDIT REPORT
+============================================================
+Report generated    : 2026-12-05 23:55:09
+Scanned directory   : /home/student/Smart-File-Organizer/test_files
+Scan time           : 2026-12-05 23:55:05
+Total files scanned : 19
+Total subdirectories: 8
+
+--- Permission audit summary ---
+  COMPLIANT        17
+  WORLD-WRITABLE   0
+  PERMISSIVE       0
+  RESTRICTIVE      0
+  UNCERTAIN        2
+  TOTAL            19
+
+--- WORLD-WRITABLE FILES (highest priority): 0 ---
+
+--- Overly permissive compared with policy: 0 ---
+
+--- Recommendation uncertain: 2 ---
+  File        : /home/student/Smart-File-Organizer/test_files/other/shared.dat
+  Current     : 664 (rw-rw-r--)
+  Recommended : unknown
+  Reason      : not proven unsafe; a person should decide [unknown file type: no automatic profile]
+  Action      : inspect the file and decide who needs access
+
+  File        : /home/student/Smart-File-Organizer/test_files/other/data.xyz
+  Current     : 644 (rw-r--r--)
+  Recommended : unknown
+  Reason      : not proven unsafe; a person should decide [unknown file type: no automatic profile]
+  Action      : inspect the file and decide who needs access
+
+
+--- Policy differences that are not security risks: 0 ---
+
+--- Special bits (setuid, setgid, sticky) and disguised programs ---
+  none
+
+--- Items that could not be fully audited ---
+  none
+
+--- Note ---
+A difference from policy is not automatically a vulnerability. Real access
+also depends on the permissions of parent directories, ACLs and mount options.

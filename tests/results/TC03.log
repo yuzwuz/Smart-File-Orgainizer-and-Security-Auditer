@@ -1,0 +1,126 @@
+$ printf 1\\n/tmp/tmp.Dv9yOnm63h/TC03/data\\nn\\n3\\n4\\n11\\n | ./main.sh
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: none yet
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Enter the directory to scan (blank to go back): Scanning...
+
+--- Scan summary ---
+Scanned directory : /tmp/tmp.Dv9yOnm63h/TC03/data
+Scan time         : 2026-12-05 23:56:54
+Regular files     : 8
+Subdirectories    : 0
+Symbolic links    : 0 (listed only, never followed or changed)
+Other objects     : 0
+Access errors     : 0
+Show details of every file? [y/N]: 
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/TC03/data  (8 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: 
+--- File size analysis ---
+Total files           : 8
+Total size of files   : 211812360 bytes (202.0 MB)
+Disk space used (du)  : 20K
+Small  (< 1.0 MB)     : 5
+Medium (1.0 MB to 100.0 MB) : 2
+Large  (> 100.0 MB)   : 1
+
+--- Largest files ---
+      100.0 MB  (104857601 bytes)  l_over_100mb
+      100.0 MB  (104857600 bytes)  m_at_100mb
+        1.0 MB  (1048576 bytes)  m_at_1mb
+     1023.9 KB  (1048575 bytes)  s_just_under
+           2 B  (2 bytes)  recent
+
+--- Smallest files ---
+           2 B  (2 bytes)  recent
+           2 B  (2 bytes)  very_old
+           2 B  (2 bytes)  future
+           2 B  (2 bytes)  older
+     1023.9 KB  (1048575 bytes)  s_just_under
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/TC03/data  (8 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: 
+--- File age analysis (by last modification time) ---
+Recent   (within 7 days)        : 5
+Older    (7 to 30 days)          : 1
+Very Old (more than 30 days)   : 1
+Unknown  (future or unreadable time) : 1
+
+--- Oldest files ---
+  2026-11-04 23:56     31 days  very_old
+  2026-11-27 23:56      8 days  older
+  2026-11-29 23:56      6 days  recent
+  2026-12-05 23:56      0 days  s_just_under
+  2026-12-05 23:56      0 days  l_over_100mb
+
+--- Most recently modified files ---
+  2026-12-05 23:56      0 days  s_just_under
+  2026-12-05 23:56      0 days  l_over_100mb
+  2026-12-05 23:56      0 days  m_at_1mb
+  2026-12-05 23:56      0 days  m_at_100mb
+  2026-11-29 23:56      6 days  recent
+
+--- Files with unknown age ---
+  2026-12-15 23:56  future
+
+============================================================
+ SMART FILE ORGANIZER WITH PERMISSION AUDITING
+============================================================
+Selected directory: /tmp/tmp.Dv9yOnm63h/TC03/data  (8 files)
+
+   1) Scan Directory
+   2) View File Categories
+   3) Analyze File Sizes
+   4) Analyze File Age
+   5) Audit File Permissions
+   6) Detect World-Writable Files
+   7) Apply Permission Profiles
+   8) Generate Reports
+   9) View Previous Reports
+  10) Configuration Settings
+  11) Exit
+Enter your choice [1-11]: Goodbye.
+[exit status 0]

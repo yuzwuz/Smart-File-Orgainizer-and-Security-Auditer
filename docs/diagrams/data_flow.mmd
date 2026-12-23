@@ -1,0 +1,18 @@
+flowchart TB
+    subgraph row1 [Collect]
+      direction LR
+      U([User]) -- directory --> P1(1. Validate<br/>directory) --> P2(2. Scan<br/>find) --> P3(3. Metadata<br/>stat, file) --> D1[(File records)]
+    end
+    subgraph row2 [Analyze]
+      direction LR
+      P4(4. Categorize<br/>type, size, age) --> P5(5. Analyze<br/>permissions) --> P6(6. Security<br/>check)
+      CF[(permissions.conf)] --> P5
+    end
+    subgraph row3 [Act and report]
+      direction LR
+      AP([User approval]) --> P7
+      P7 -- chmod --> FS[(File System)]
+      P7(7. Preview, approve,<br/>chmod, verify) --> LG[(audit.log)] --> P8(8. Generate<br/>reports) --> R[(Report files)]
+    end
+    row1 -- file records --> row2
+    row2 -- findings and recommendations --> row3

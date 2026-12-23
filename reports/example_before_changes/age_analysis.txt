@@ -1,0 +1,28 @@
+============================================================
+ AGE ANALYSIS
+============================================================
+Report generated    : 2026-12-05 23:56:41
+Scanned directory   : /home/student/Smart-File-Organizer/test_files
+Scan time           : 2026-12-05 23:56:41
+Total files scanned : 19
+Total subdirectories: 8
+
+--- File age analysis (by last modification time) ---
+Recent   (within 7 days)        : 15
+Older    (7 to 30 days)          : 2
+Very Old (more than 30 days)   : 2
+Unknown  (future or unreadable time) : 0
+
+--- Oldest files ---
+  2025-10-31 23:56    400 days  other/data.xyz
+  2026-09-06 23:56     90 days  scripts/hello.c
+  2026-11-20 23:56     15 days  images/photo.jpg
+  2026-11-20 23:56     15 days  documents/readme.txt
+  2026-12-05 23:56      0 days  videos/lecture.mp4
+
+--- Most recently modified files ---
+  2026-12-05 23:56      0 days  videos/lecture.mp4
+  2026-12-05 23:56      0 days  videos/large_movie.avi
+  2026-12-05 23:56      0 days  videos/medium_clip.mkv
+  2026-12-05 23:56      0 days  images/logo.png
+  2026-12-05 23:56      0 days  audio/beep.wav

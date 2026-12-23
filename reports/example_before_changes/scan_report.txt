@@ -1,0 +1,204 @@
+============================================================
+ SCAN REPORT
+============================================================
+Report generated    : 2026-12-05 23:56:41
+Scanned directory   : /home/student/Smart-File-Organizer/test_files
+Scan time           : 2026-12-05 23:56:41
+Total files scanned : 19
+Total subdirectories: 8
+
+--- Summary ---
+Scanned directory : /home/student/Smart-File-Organizer/test_files
+Scan time         : 2026-12-05 23:56:41
+Regular files     : 19
+Subdirectories    : 8
+Symbolic links    : 1 (listed only, never followed or changed)
+Other objects     : 0
+Access errors     : 0
+
+--- Category counts ---
+Category     Files
+Documents    6
+Images       2
+Videos       3
+Audio        1
+Scripts      4
+Archives     1
+Other        2
+TOTAL        19
+
+--- Symbolic links (not followed) ---
+  /home/student/Smart-File-Organizer/test_files/other/link_to_notes
+
+--- File details ---
+
+[1] lecture.mp4
+    Path       : /home/student/Smart-File-Organizer/test_files/videos/lecture.mp4
+    Extension  : mp4
+    Type       : Videos (video/mp4)
+    Size       : 24 bytes (24 B)
+    Modified   : 2026-12-05 23:56
+    Permission : 644 (rw-r--r--)
+    Owner      : student:student
+
+[2] large_movie.avi
+    Path       : /home/student/Smart-File-Organizer/test_files/videos/large_movie.avi
+    Extension  : avi
+    Type       : Videos (application/octet-stream)
+    Size       : 105906176 bytes (101.0 MB)
+    Modified   : 2026-12-05 23:56
+    Permission : 644 (rw-r--r--)
+    Owner      : student:student
+
+[3] medium_clip.mkv
+    Path       : /home/student/Smart-File-Organizer/test_files/videos/medium_clip.mkv
+    Extension  : mkv
+    Type       : Videos (application/octet-stream)
+    Size       : 5242880 bytes (5.0 MB)
+    Modified   : 2026-12-05 23:56
+    Permission : 644 (rw-r--r--)
+    Owner      : student:student
+
+[4] logo.png
+    Path       : /home/student/Smart-File-Organizer/test_files/images/logo.png
+    Extension  : png
+    Type       : Images (image/png)
+    Size       : 29 bytes (29 B)
+    Modified   : 2026-12-05 23:56
+    Permission : 644 (rw-r--r--)
+    Owner      : student:student
+
+[5] photo.jpg
+    Path       : /home/student/Smart-File-Organizer/test_files/images/photo.jpg
+    Extension  : jpg
+    Type       : Images (image/jpeg)
+    Size       : 22 bytes (22 B)
+    Modified   : 2026-11-20 23:56
+    Permission : 644 (rw-r--r--)
+    Owner      : student:student
+
+[6] beep.wav
+    Path       : /home/student/Smart-File-Organizer/test_files/audio/beep.wav
+    Extension  : wav
+    Type       : Audio (audio/x-wav)
+    Size       : 44 bytes (44 B)
+    Modified   : 2026-12-05 23:56
+    Permission : 600 (rw-------)
+    Owner      : student:student
+
+[7] documents.tar.gz
+    Path       : /home/student/Smart-File-Organizer/test_files/archives/documents.tar.gz
+    Extension  : gz
+    Type       : Archives (application/gzip)
+    Size       : 411 bytes (411 B)
+    Modified   : 2026-12-05 23:56
+    Permission : 644 (rw-r--r--)
+    Owner      : student:student
+
+[8] hello.c
+    Path       : /home/student/Smart-File-Organizer/test_files/scripts/hello.c
+    Extension  : c
+    Type       : Scripts (text/x-c)
+    Size       : 48 bytes (48 B)
+    Modified   : 2026-09-06 23:56
+    Permission : 644 (rw-r--r--)
+    Owner      : student:student
+
+[9] library.sh
+    Path       : /home/student/Smart-File-Organizer/test_files/scripts/library.sh
+    Extension  : sh
+    Type       : Scripts (text/plain)
+    Size       : 50 bytes (50 B)
+    Modified   : 2026-12-05 23:56
+    Permission : 644 (rw-r--r--)
+    Owner      : student:student
+
+[10] runme
+    Path       : /home/student/Smart-File-Organizer/test_files/scripts/runme
+    Extension  : (none)
+    Type       : Scripts (text/x-shellscript)
+    Size       : 40 bytes (40 B)
+    Modified   : 2026-12-05 23:56
+    Permission : 777 (rwxrwxrwx)
+    Owner      : student:student
+
+[11] backup.sh
+    Path       : /home/student/Smart-File-Organizer/test_files/scripts/backup.sh
+    Extension  : sh
+    Type       : Scripts (text/x-shellscript)
+    Size       : 34 bytes (34 B)
+    Modified   : 2026-12-05 23:56
+    Permission : 755 (rwxr-xr-x)
+    Owner      : student:student
+
+[12] shared.dat
+    Path       : /home/student/Smart-File-Organizer/test_files/other/shared.dat
+    Extension  : dat
+    Type       : Other (text/plain)
+    Size       : 29 bytes (29 B)
+    Modified   : 2026-12-05 23:56
+    Permission : 666 (rw-rw-rw-)
+    Owner      : student:student
+
+[13] README
+    Path       : /home/student/Smart-File-Organizer/test_files/other/README
+    Extension  : (none)
+    Type       : Documents (text/plain)
+    Size       : 33 bytes (33 B)
+    Modified   : 2026-12-05 23:56
+    Permission : 644 (rw-r--r--)
+    Owner      : student:student
+
+[14] data.xyz
+    Path       : /home/student/Smart-File-Organizer/test_files/other/data.xyz
+    Extension  : xyz
+    Type       : Other (application/octet-stream)
+    Size       : 10 bytes (10 B)
+    Modified   : 2025-10-31 23:56
+    Permission : 644 (rw-r--r--)
+    Owner      : student:student
+
+[15] readme.txt
+    Path       : /home/student/Smart-File-Organizer/test_files/documents/readme.txt
+    Extension  : txt
+    Type       : Documents (text/plain)
+    Size       : 32 bytes (32 B)
+    Modified   : 2026-11-20 23:56
+    Permission : 644 (rw-r--r--)
+    Owner      : student:student
+
+[16] my semester report.txt
+    Path       : /home/student/Smart-File-Organizer/test_files/documents/my semester report.txt
+    Extension  : txt
+    Type       : Documents (text/plain)
+    Size       : 30 bytes (30 B)
+    Modified   : 2026-12-05 23:56
+    Permission : 666 (rw-rw-rw-)
+    Owner      : student:student
+
+[17] budget (final) & draft.txt
+    Path       : /home/student/Smart-File-Organizer/test_files/documents/budget (final) & draft.txt
+    Extension  : txt
+    Type       : Documents (text/plain)
+    Size       : 14 bytes (14 B)
+    Modified   : 2026-12-05 23:56
+    Permission : 644 (rw-r--r--)
+    Owner      : student:student
+
+[18] notes.pdf
+    Path       : /home/student/Smart-File-Organizer/test_files/documents/notes.pdf
+    Extension  : pdf
+    Type       : Documents (application/pdf)
+    Size       : 45 bytes (45 B)
+    Modified   : 2026-12-05 23:56
+    Permission : 777 (rwxrwxrwx)
+    Owner      : student:student
+
+[19] my_secret_notes.txt
+    Path       : /home/student/Smart-File-Organizer/test_files/documents/my_secret_notes.txt
+    Extension  : txt
+    Type       : Documents (text/plain)
+    Size       : 23 bytes (23 B)
+    Modified   : 2026-12-05 23:56
+    Permission : 644 (rw-r--r--)
+    Owner      : student:student
